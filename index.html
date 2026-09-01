@@ -415,11 +415,10 @@
   <!-- HERO -->
   <section id="hero">
     <div class="container">
-      <p class="hero-eyebrow"> Data Scientist · AI Builder · Researcher</p>
-      <h1>Hi, I'm Siddhi<br>I build AI that<br><em>actually knows you.</em></h1>
+      <p class="hero-eyebrow"> Data Scientist · AI Engineer · Researcher</p>
+      <h1>Hi, I'm Siddhi<br>I like building things with AI.</h1>
       <p class="hero-sub">
-        Data scientist and ML researcher with 4 peer-reviewed publications.
-        Currently building MindMirror, a personal AI that learns not just what you know, but how you think.
+        Data scientist and AI/ML researcher with 4 peer-reviewed publications.
       </p>
       <div class="hero-cta">
         <a href="#projects" class="btn btn-primary">See my work</a>
@@ -451,25 +450,25 @@
     <div class="container">
       <p class="section-label">About</p>
       <p class="about-body">
-        I'm a <strong>data scientist and AI builder</strong> with an MS in Computer Science
-        (Data Science specialization) from Seattle University and a BE in Computer Engineering
+        I'm a <strong>data scientist and AI enthusiast</strong> with a Master in Computer Science
+        (Data Science specialization) from Seattle University and a Bachelor in Computer Engineering
         from the University of Pune. My research lives at the intersection of
-        <strong>data quality and model behavior</strong> — the idea that better AI starts
+        <strong>data quality and model behavior,</strong> the idea that better AI starts
         with better data, not just bigger models.
       </p>
       <p class="about-body">
         As part of a research team at Seattle University, I contributed to work on synthetic data generation
         for class-imbalanced medical datasets, published across IEEE Access, DaWaK, and DASFAA.
-        Currently I'm building <strong>MindMirror</strong> — a personal AI memory system that
+        Currently I'm building a personal AI memory system that
         captures how you think, not just what you know.
       </p>
-      <div class="about-highlight">
+      <!-- <div class="about-highlight">
         "I believe the next breakthrough in AI isn't a bigger model — it's a more personal one."
-      </div>
-      <p class="about-body">
+      </div> -->
+      <!-- <p class="about-body">
         Outside of building, I create content on <strong>self-discovery and unlearning</strong>
         on Instagram, and I'm learning German — because apparently one language wasn't enough of a challenge.
-      </p>
+      </p> -->
       <div class="skills-grid">
         <span class="skill-tag">Python</span>
         <span class="skill-tag">SQL</span>
@@ -500,15 +499,15 @@
           <p class="timeline-period">May 2025 — Present</p>
           <p class="timeline-role">Data Analyst</p>
           <p class="timeline-org">Boston Financial Advisory Group</p>
-          <p class="timeline-desc">Building analytical systems and data pipelines for financial advisory workflows.</p>
+          <p class="timeline-desc">Designed the data validation layer of an ML pipeline, building automated leakage checks to stop future settlement data from contaminating historical training sets, and resolved a sync-lag bug (via a SQL look-back window) responsible for 5% of apparent missing data, on top of the ETL automation that cut reporting time 40%.</p>
         </div>
 
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <p class="timeline-period">Feb. 2023 — Apr. 2025</p>
-          <p class="timeline-role">Data Science Graduate Researcher</p>
+          <p class="timeline-role">Research Data Scientist</p>
           <p class="timeline-org">Seattle University</p>
-          <p class="timeline-desc">Contributed to the SDGnE research team, synthetic data generation for class-imbalanced medical datasets, published across IEEE Access, DaWaK, and DASFAA. Developed hands-on ML expertise on Jetstream2/NVIDIA A100 GPU infrastructure.</p>
+          <p class="timeline-desc">ran extensive experimentation across synthetic-data generation and classification: built and benchmarked 5 SMOTE variants and 3 autoencoder architectures, designed a novel adaptive-control SMOTE algorithm, and trained/tuned multiple classical and transfer-learning classifiers on cloud GPUs — packaged into SDGnE, a reusable framework later adopted by other researchers, with results validated through a custom statistical evaluation pipeline and published across 4 peer-reviewed venues.</p>
         </div>
 
         <div class="timeline-item">
@@ -516,7 +515,7 @@
           <p class="timeline-period">Jan. 2020 — Jan. 2022</p>
           <p class="timeline-role">Software Engineer</p>
           <p class="timeline-org">M.B.B. Consulting</p>
-          <p class="timeline-desc">Architected REST APIs and a Flask backend connecting client applications to PostgreSQL at 99.9% uptime, cutting quote generation time by 50%. Automated ETL pipelines processing 1M+ records with Python, SQL, and AWS — and ran A/B tests that contributed to $40K in projected annual gains.</p>
+          <p class="timeline-desc">Built cost-estimation models (Linear Regression, Random Forest) optimized on RMSE/MAE to improve pricing accuracy, and built an NLP pipeline (spaCy + regex) that cut PDF data-extraction time 80% (5 min → 1 min), saving 6.7 hours/week, alongside REST APIs and a 1M+ record ETL pipeline.</p>
         </div>
 
       </div>
@@ -574,7 +573,7 @@
           <p class="project-desc">
             A personal AI system that learns how you think, not just what you know.
             Uses RAG and structured personal context to make every interaction feel like
-            working with someone who has known you for months — without re-explaining yourself every time.
+            working with someone who has known you for months, without re-explaining yourself every time.
           </p>
           <div class="stack-tags">
             <span class="stack-tag">Claude API</span>
@@ -585,11 +584,28 @@
           </div>
         </a>
 
+        <a href="https://github.com/Siddheshwari19" target="_blank" class="project-card featured">
+          <span class="project-status">Personal project</span>
+          <p class="project-title">Agent Orchestration Framework</p>
+          <p class="project-desc">
+            An orchestration system that wraps Claude in a plan-act-reflect loop with typed tools, human-approval checkpoints for high-risk actions, and full audit logging, turning a stateless LLM into a durable, safely-supervised autonomous agent.
+          </p>
+          <div class="stack-tags">
+            <span class="stack-tag">Claude API</span>
+            <span class="stack-tag">FastAPI</span>
+            <span class="stack-tag">Redis</span>
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">PostgreSQL</span>
+            <span class="stack-tag">Celery</span>
+            <span class="stack-tag">Pydantic</span>
+          </div>
+        </a>
+
         <a href="https://seattle-university.gitbook.io/sdgne" target="_blank" class="project-card">
           <span class="project-status">Published · Open source</span>
           <p class="project-title">SDGnE Python Package</p>
           <p class="project-desc">
-            Open source Python package stemming from the SDGnE research project — lets users
+            Open source Python package stemming from the SDGnE research project, lets users
             generate synthetic data from our designed algorithm for rare event and imbalanced
             classification tasks. Published research, usable tool.
           </p>
@@ -607,7 +623,7 @@
           <p class="project-title">Trail Recommendation AI Agent</p>
           <p class="project-desc">
             An end-to-end AI agent that monitors calendar events, retrieves real-time weather data,
-            and reasons across a personal trail database to deliver context-aware hiking recommendations —
+            and reasons across a personal trail database to deliver context-aware hiking recommendations,
             demonstrating full agent orchestration with tool use, memory, and multi-API reasoning.
           </p>
           <div class="stack-tags">
@@ -641,7 +657,7 @@
           <p class="project-title">WalkExplorer</p>
           <p class="project-desc">
             A cloud-hosted multimodal AI tool on GCP using CLIP transformers and OpenStreetMap data
-            to assess urban walkability. Benchmarked against human ratings with automated test validation —
+            to assess urban walkability. Benchmarked against human ratings with automated test validation,
             published at DASFAA 2026.
           </p>
           <div class="stack-tags">
@@ -659,7 +675,7 @@
           <p class="project-title">Transformer LLM from Scratch</p>
           <p class="project-desc">
             Trained a GPT model on the Shakespeare dataset using nanoGPT with character-level
-            tokenization and AdamW. Achieved validation loss ~1.8 — built to understand transformer
+            tokenization and AdamW. Achieved validation loss ~1.8, built to understand transformer
             architecture and ML math from first principles, not just use the API.
           </p>
           <div class="stack-tags">
@@ -708,7 +724,7 @@
     </div>
   </section>
 
-  <!-- READING -->
+  <!-- READING
   <section id="reading">
     <div class="container">
       <p class="section-label">Reading</p>
@@ -751,9 +767,9 @@
 
       </div>
     </div>
-  </section>
+  </section> -->
 
-  <!-- WRITING -->
+  <!-- WRITING
   <section id="writing">
     <div class="container">
       <p class="section-label">Writing</p>
@@ -770,7 +786,7 @@
         <a href="https://x.com/Siddheshwari19" target="_blank" class="btn btn-outline">Follow along</a>
       </div>
     </div>
-  </section>
+  </section> -->
 
   <!-- CONTACT -->
   <section id="contact">
@@ -778,7 +794,7 @@
       <p class="section-label">Let's connect</p>
       <p class="contact-intro">
         I'm currently open to AI/ML engineering, applied research, and data science roles.
-        If you're building something interesting or just want to talk AI — I'd love to hear from you.
+        If you're building something interesting or just want to talk AI, I'd love to hear from you.
       </p>
       <div class="contact-links">
 
